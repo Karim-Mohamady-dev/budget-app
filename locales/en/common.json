@@ -1,1 +1,254 @@
-{"actions":{"reset":"Reset demo data"},"app":{"name":"Budget App","tagline":"Spend smart, save more"},"categories":{"budget":"Budget","dining":"Dining out","entertainment":"Entertainment","groceries":"Groceries","health":"Health","housing":"Housing","left":"left","overBudget":"Over budget","overBy":"over by","shopping":"Shopping","spent":"Spent","subtitle":"How much of each monthly budget is used up","title":"Budgets by category","transport":"Transport","utilities":"Utilities"},"chart":{"expenses":"Expenses","income":"Income","subtitle":"Income vs. spending for each demo month — the selected month is highlighted","title":"Income vs. expenses"},"footer":{"demo":"Demo data — all figures are sample numbers stored only in your browser.","madeWith":"Built with React, TypeScript, Vite and Tailwind CSS."},"form":{"add":"Add expense","amount":"Amount ($)","amountError":"Enter an amount greater than 0.","category":"Category","categoryError":"Choose a category.","date":"Date","note":"Note (optional)","notePlaceholder":"e.g. Weekly grocery run","selectCategory":"Select a category","subtitle":"It updates your totals and progress bars right away","title":"Add an expense"},"header":{"subtitle":"Track every dollar, month by month","title":"Your money, at a glance"},"months":{"label":"Month","nov":"Nov 2026","oct":"Oct 2026","sep":"Sep 2026"},"notes":{"bakery":"Bakery","books":"Books","brunch":"Weekend brunch","bus-pass":"Monthly bus pass","coffee":"Coffee with friends","concert":"Concert tickets","dentist":"Dentist visit","dinner":"Dinner with friends","electricity":"Electricity bill","farmers-market":"Farmers market","fuel":"Fuel","grocery-topup":"Grocery top-up","gym":"Gym membership","internet":"Internet bill","jacket":"Winter jacket","lunch":"Work lunch","movie":"Movie night","pharmacy":"Pharmacy","pizza":"Pizza night","rent":"Monthly rent","ride-share":"Ride share","shoes":"New shoes","streaming":"Streaming subscription","takeaway":"Takeaway dinner","taxi":"Taxi","water":"Water bill","weekly-groceries":"Weekly grocery run"},"savings":{"addAmount":"Amount to add ($)","addButton":"Add to savings","amountError":"Enter an amount greater than 0.","goal":"Goal","reached":"Goal reached — nice work!","remaining":"to reach your goal","saved":"Saved","subtitle":"Put a little aside every month","title":"Savings goal"},"summary":{"income":"Income","ofBudget":"of budget used","remaining":"Remaining","savingsRate":"Savings rate","spent":"Total spent","totalBudget":"Total budget"},"transactions":{"count":"transactions","delete":"Delete transaction","empty":"No transactions yet this month. Add your first expense above.","subtitle":"Everything you spent this month","title":"Transactions"}}
+{
+  "nav": {
+    "product": "Envelopes",
+    "features": "What's inside",
+    "how": "How it works",
+    "pricing": "Pricing",
+    "faq": "FAQ",
+    "cta": "Start a budget",
+    "menu": "Menu",
+    "close": "Close",
+    "skip": "Skip to content",
+    "lang": "العربية"
+  },
+  "hero": {
+    "eyebrow": "Household budget",
+    "title": "A budget two people can actually keep",
+    "subtitle": "Split the month into envelopes: rent, food, school, transport, the rest. Both people see what is left in each one, so nobody has to ask whether the school payment went out.",
+    "proof": "9 envelopes · 2 people · one shared view",
+    "trust": "26,000 households budget with Envelope",
+    "photoAlt": "A notebook with a monthly plan on a table",
+    "caption": "This month, Cairo household"
+  },
+  "panel": {
+    "label": "This month",
+    "note": "Every envelope shows what went out, by whom, and what is left.",
+    "items": [
+      {
+        "name": "Rent",
+        "meta": "Paid 1st · 8,500 of 8,500",
+        "value": "Closed"
+      },
+      {
+        "name": "Food",
+        "meta": "6,200 of 9,000 · 12 days left",
+        "value": "31% left"
+      },
+      {
+        "name": "School",
+        "meta": "Due 15th · 4,800 of 4,800",
+        "value": "Due"
+      },
+      {
+        "name": "Transport",
+        "meta": "1,340 of 2,500 · 2 people",
+        "value": "46% used"
+      }
+    ]
+  },
+  "stats": {
+    "items": [
+      {
+        "value": "26,000",
+        "label": "households budgeting with Envelope"
+      },
+      {
+        "value": "9",
+        "label": "envelopes in a typical month"
+      },
+      {
+        "value": "2",
+        "label": "people, one shared view, no spreadsheets"
+      },
+      {
+        "value": "1",
+        "label": "number that matters: what is left before payday"
+      }
+    ],
+    "note": "Nothing is linked to a bank unless you ask for it."
+  },
+  "problem": {
+    "eyebrow": "Why Envelope",
+    "title": "One spreadsheet, two people, constant arguments",
+    "text": "The budget lives on one phone, one person updates it, and the other finds out the food money ran out at the supermarket.",
+    "items": [
+      {
+        "title": "Envelopes, not categories",
+        "text": "A fixed amount per envelope each month. When it is gone it is gone, and both people can see that before they spend."
+      },
+      {
+        "title": "Two people, one number",
+        "text": "Both people add spending in the same place. The envelope changes for both, with who spent it and when."
+      },
+      {
+        "title": "Bills before payday",
+        "text": "The calendar shows what is due before the next salary, so the school payment never surprises anyone."
+      }
+    ]
+  },
+  "features": {
+    "eyebrow": "What's inside",
+    "title": "What it does",
+    "items": [
+      {
+        "title": "Envelopes",
+        "text": "Rent, food, school, transport and anything else, each with a monthly amount and a running balance."
+      },
+      {
+        "title": "Two-person entry",
+        "text": "Both people add spending from their own phone, and every entry says who added it."
+      },
+      {
+        "title": "Bill calendar",
+        "text": "What is due before payday, with a reminder two days before each one."
+      },
+      {
+        "title": "Arabic and English",
+        "text": "Both languages, with Arabic numerals if that is how you write amounts at home."
+      }
+    ]
+  },
+  "steps": {
+    "eyebrow": "How it works",
+    "title": "Three screens a month",
+    "items": [
+      {
+        "title": "Set the envelopes",
+        "text": "Last month's spending suggests the amounts. You adjust them once, together."
+      },
+      {
+        "title": "Add spending as it happens",
+        "text": "One field and an envelope. Ten seconds at the till, not a Sunday of receipts."
+      },
+      {
+        "title": "Check before payday",
+        "text": "One screen: what is left in each envelope and what is due before the salary lands."
+      }
+    ]
+  },
+  "social": {
+    "eyebrow": "Households",
+    "title": "What people say",
+    "items": [
+      {
+        "quote": "We stopped arguing about food money in the second month. Both of us can see the envelope, so there is nothing to argue about.",
+        "name": "Mariam Adel",
+        "role": "Cairo",
+        "avatar": "avatar-1.jpg"
+      },
+      {
+        "quote": "The bill calendar before payday is the only reason I have not missed the school payment twice.",
+        "name": "Ahmed Sobhy",
+        "role": "Giza",
+        "avatar": "avatar-2.jpg"
+      }
+    ]
+  },
+  "pricing": {
+    "eyebrow": "Pricing",
+    "title": "Free for one household",
+    "subtitle": "One budget, two people, no card. The paid plan adds history and shared goals.",
+    "monthly": "Monthly",
+    "yearly": "Yearly",
+    "yearlyNote": "Save 25%",
+    "note": "Prices in USD per household.",
+    "popular": "Most households pick this",
+    "tiers": [
+      {
+        "name": "Household",
+        "desc": "One budget, two people",
+        "priceMonthly": "Free",
+        "priceYearly": "Free",
+        "period": "forever",
+        "features": [
+          "9 envelopes",
+          "Two-person entry",
+          "Bill calendar",
+          "Arabic and English"
+        ],
+        "cta": "Start a budget"
+      },
+      {
+        "name": "Plus",
+        "desc": "History and shared goals",
+        "priceMonthly": "$4",
+        "priceYearly": "$36",
+        "period": "per household",
+        "features": [
+          "12 months of history",
+          "Shared goals",
+          "Export to spreadsheet",
+          "Three people"
+        ],
+        "cta": "Start free trial"
+      },
+      {
+        "name": "Family",
+        "desc": "Up to six people",
+        "priceMonthly": "$8",
+        "priceYearly": "$72",
+        "period": "per household",
+        "features": [
+          "Everything in Plus",
+          "Teen accounts",
+          "Allowances",
+          "Named support"
+        ],
+        "cta": "Talk to us"
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Before you start",
+    "items": [
+      {
+        "q": "Do you connect to my bank?",
+        "a": "Not unless you ask. The default is manual entry, which takes ten seconds and keeps your bank details out of it."
+      },
+      {
+        "q": "Can my partner see everything?",
+        "a": "Yes, that is the point. Every entry shows who added it, and neither person can hide an envelope."
+      },
+      {
+        "q": "What happens at the end of the month?",
+        "a": "Envelopes reset and the leftover carries over if you choose. On the free plan you see the current month only."
+      }
+    ]
+  },
+  "final": {
+    "title": "Set the envelopes tonight",
+    "text": "Two people, nine envelopes, one number before payday.",
+    "cta": "Start a budget",
+    "note": "Free · No card · No bank login",
+    "photoAlt": "A monthly budget written in a notebook"
+  },
+  "form": {
+    "label": "Email",
+    "placeholder": "you@example.com",
+    "button": "Start a budget",
+    "errorRequired": "Enter your email to start the budget.",
+    "errorEmail": "That address does not look right. Check it and try again.",
+    "success": "Thanks. The link to set your envelopes is on its way.",
+    "privacyNote": "We use your email only for your budget."
+  },
+  "footer": {
+    "tagline": "A two-person household budget built on envelopes and what is due before payday.",
+    "product": "Product",
+    "company": "Company",
+    "privacy": "Privacy policy",
+    "terms": "Terms of service",
+    "rights": "All rights reserved.",
+    "privacyText": "This is a demo privacy notice. Envelope stores your entries and never connects to a bank without asking.",
+    "termsText": "This is a demo terms notice. The household plan is free; paid plans can be cancelled any time."
+  },
+  "cookie": {
+    "text": "We use cookies to keep you signed in and remember your language.",
+    "accept": "Accept",
+    "decline": "Decline"
+  },
+  "misc": {
+    "demo": "Sample month",
+    "backTop": "Back to top"
+  }
+}
